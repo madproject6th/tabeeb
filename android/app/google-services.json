@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "655193725453",
+    "project_id": "appointmentbookingapp-c8c9c",
+    "storage_bucket": "appointmentbookingapp-c8c9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655193725453:android:96390616a0e8a9e7f6d344",
+        "android_client_info": {
+          "package_name": "com.example.tabeeb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAadon82_tMoz9P9nIwx-Yqv2bkBvuVfsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
